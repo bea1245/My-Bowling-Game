@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <title>Bowling Game</title>
+  </head>
+  <body>
+    <div class="scoreboard" id="scoreboard">
+      <div class="player" id="player1">
+        <h3>Mary</h3>
+        <p>Score: <span id="player1-score" class="player-score">0</span></p>
+      </div>
+      <div class="player" id="player2">
+        <h3>Bea</h3>
+        <p>Score: <span id="player2-score" class="player-score">0</span></p>
+      </div>
+      <div class="player" id="player3">
+        <h3>John</h3>
+        <p>Score: <span id="player3-score" class="player-score">0</span></p>
+      </div>
+    </div>
+    <div class="current-player" id="current-player">
+      🎳 Current Player: <span id="current-player-name">Mary</span>
+    </div>
+    <div class="game-container">
+      <!--left gutter-->
+      <div id="alley" class="use-bumpers">
+        <div class="gutter" id="gutter-left"></div>
+        <div class="gutter" id="gutter-right"></div>
+        <div class="row">
+          <div class="pin"></div>
+          <div class="pin"></div>
+          <div class="pin"></div>
+          <div class="pin"></div>
+        </div>
+        <div class="row">
+          <div class="pin"></div>
+          <div class="pin"></div>
+          <div class="pin"></div>
+        </div>
+        <div class="row">
+          <div class="pin"></div>
+          <div class="pin"></div>
+        </div>
+        <div class="row">
+          <div class="pin"></div>
+        </div>
+        <div id="ball"></div>
+      </div>
+    </div>
+    <button id="toggleGutters">Toggle Gutters</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
